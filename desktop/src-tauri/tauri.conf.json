@@ -1,8 +1,8 @@
 {
   "$schema": "https://schema.tauri.app/config/2",
-  "productName": "照片分享",
+  "productName": "PhotoShare",
   "version": "0.1.0",
-  "identifier": "com.administrator.photo-share-desktop",
+  "identifier": "io.github.yulincarp.photoshare",
   "build": {
     "frontendDist": "../src"
   },
